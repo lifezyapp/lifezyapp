@@ -2,7 +2,7 @@
 
 Your whole life is spread over too many apps. **Lifezy** puts it all in one.
 
-**[Join the waitlist](https://lifezy.kit.com/2ea1728f01)** · [Website](https://get.lifezyapp.workers.dev) · [Instagram](https://www.instagram.com/getlifezy) · [TikTok](https://www.tiktok.com/@getlifezy)
+**[Join the waitlist](https://lifezy.kit.com/2ea1728f01)** · [Website](https://get.lifezyapp.workers.dev) · [Instagram](https://www.instagram.com/getlifezy) · [TikTok](https://www.tiktok.com/@getlifezy) · [Discord](https://discord.gg/rp39cmhftA)
 
 <img src="https://get.lifezyapp.workers.dev/img/phone.webp" alt="The Lifezy home screen" width="300">
 
@@ -29,5 +29,7 @@ I'm building Lifezy right now, for iPhone and Android. There is no release date 
 ## Tell me what you think
 
 Got an idea, or is something missing? [Send me your feedback](https://github.com/lifezyapp/lifezyapp/issues/new/choose). Issues are public, so please leave out personal details.
+
+Prefer to chat? [Join the Discord](https://discord.gg/rp39cmhftA) and help decide what comes next.
 
 The app's source code is private. © 2026 Lifezy. All rights reserved.
